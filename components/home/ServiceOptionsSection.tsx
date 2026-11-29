@@ -12,7 +12,7 @@ const doorstepPoints = [
 ];
 
 const inShopPoints = [
-  "Walk into our shop at GK Layout, Hosa Road",
+  "Walk into our shop at C K Nagar, Hosa Road",
   "Watch your phone or laptop being repaired live",
   "Open workshop — full transparency, no back rooms",
   "Faster turnaround for complex repairs",
@@ -97,7 +97,7 @@ export function ServiceOptionsSection() {
               </div>
 
               <p className="text-ink-mid text-[14px] leading-relaxed">
-                Visit our open workshop at GK Layout, Hosa Road. Sit with our technician and watch
+                Visit our open workshop at C K Nagar, Hosa Road. Sit with our technician and watch
                 your device being repaired — full transparency, no back rooms, no surprises.
               </p>
 

@@ -67,7 +67,7 @@ const values = [
     color: "text-gold",
     bg: "bg-gold/10",
     title: "₹15/km Pickup & Drop",
-    desc: "Can't wait at home? Pickup is the same day. We repair it at our GK Layout shop and send it back on normal delivery — the drop can be deferred. Charged at ₹15 per km.",
+    desc: "Can't wait at home? Pickup is the same day. We repair it at our C K Nagar shop and send it back on normal delivery — the drop can be deferred. Charged at ₹15 per km.",
   },
   {
     icon: Award,
@@ -98,7 +98,7 @@ const stats = [
 // Suggested shots: shop front, repair counter, technician at work, accessories shelf,
 // inside shop wide, team photo, tools closeup, happy customer (with permission).
 const shopImages: { src: string; caption: string }[] = [
-  { src: "", caption: "Our Shop — GK Layout, Hosa Road" },
+  { src: "", caption: "Our Shop — C K Nagar, Hosa Road" },
   { src: "", caption: "Repair Counter" },
   { src: "", caption: "Technician at Work" },
   { src: "", caption: "Accessories & Products" },
@@ -114,7 +114,7 @@ const aboutPageSchema = {
   url: aboutUrl,
   name: "About Abhishek Stores and Mobile Shop — AS & MS",
   description:
-    "Abhishek Stores and Mobile Shop is South Bengaluru's trusted doorstep mobile and laptop repair service. Founded by Abhishek, operating from GK Layout, Hosa Road, Electronic City, Bengaluru.",
+    "Abhishek Stores and Mobile Shop is South Bengaluru's trusted doorstep mobile and laptop repair service. Founded by Abhishek, operating from C K Nagar, Hosa Road, Electronic City, Bengaluru.",
   isPartOf: { "@id": `${siteConfig.url}/#website` },
   about: { "@id": `${siteConfig.url}/#business` },
   inLanguage: "en-IN",
@@ -156,7 +156,7 @@ export default function AboutPage() {
         </div>
         <div className="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 text-center">
           <div className="inline-flex items-center gap-1.5 bg-gold/10 border border-gold/30 text-gold text-[11px] font-semibold uppercase tracking-widest rounded-full px-4 py-1.5 mb-6">
-            <MapPin className="h-3 w-3" /> GK Layout · Hosa Road · Electronic City
+            <MapPin className="h-3 w-3" /> C K Nagar · Hosa Road · Electronic City
           </div>
           <h1 className="font-display font-bold text-[2rem] sm:text-[2.8rem] leading-[1.1] tracking-tight text-ink mb-5">
             About{" "}
@@ -257,7 +257,7 @@ export default function AboutPage() {
               Inside Our <span className="text-gold">Shop</span>
             </h2>
             <p className="text-ink-mid mt-2 text-[0.95rem]">
-              A look at where the magic happens — GK Layout, Hosa Road, Electronic City
+              A look at where the magic happens — C K Nagar, Hosa Road, Electronic City
             </p>
           </div>
 

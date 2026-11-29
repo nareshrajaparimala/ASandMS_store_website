@@ -424,8 +424,8 @@ A square app icon with a slightly rounded corner (radius 22%). Background: Elect
   9606246512
   wa.me/919606246512
 
-  GK Layout, Hosa Road
-  Electronic City, Bengaluru 560100
+  C K Nagar, Hosa Road
+  Electronic City Post, Bengaluru 560100
 
   Serving all of South Bengaluru
 ```
@@ -459,4 +459,4 @@ Payment after repair · 6-month warranty
 ---
 
 *AS ♭ MS Brand Guidelines v1.0 — 2026-10-11*
-*Abhishek Stores and Mobile Shop, GK Layout, Hosa Road, Electronic City, Bengaluru 560100*
+*Abhishek Stores and Mobile Shop, C K Nagar, Hosa Road, Electronic City Post, Bengaluru 560100*

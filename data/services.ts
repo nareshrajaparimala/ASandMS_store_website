@@ -174,11 +174,11 @@ export const services: Service[] = [
     ctaMessage: "Hi, I need pickup and delivery for repair",
     heroTagline: "Can't Wait at Home? We Collect, Fix & Return",
     fullDescription:
-      "Our pickup and delivery service is perfect when you can't step out. Simply WhatsApp us, and our technician collects your device the same day from your address, repairs it at our shop in GK Layout, and sends it back on normal delivery within our 20km service zone. Delivery can be deferred if you need it later.",
+      "Our pickup and delivery service is perfect when you can't step out. Simply WhatsApp us, and our technician collects your device the same day from your address, repairs it at our shop in C K Nagar, and sends it back on normal delivery within our 20km service zone. Delivery can be deferred if you need it later.",
     faqs: [
       {
         q: "How does the pickup and delivery work?",
-        a: "Our technician collects your device from your address, repairs it at our shop in GK Layout, and delivers it back — within our 20km South Bengaluru service zone.",
+        a: "Our technician collects your device from your address, repairs it at our shop in C K Nagar, and delivers it back — within our 20km South Bengaluru service zone.",
       },
       {
         q: "How long will my device be away?",

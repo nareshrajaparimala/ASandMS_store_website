@@ -9,7 +9,7 @@
 | Detail | Info |
 |--------|------|
 | WhatsApp / Call | [9606246512](https://wa.me/919606246512) |
-| Address | No. 30, Khata No. 167, 13th Cross, Gully 1st Right, G K Layout, Hosa Road, E City, Bengaluru — 560100 |
+| Address | No. 852, 2nd Cross, Near Chitra Studio, C K Nagar, Hosa Road, Electronic City Post, Bengaluru — 560100 |
 
 ---
 

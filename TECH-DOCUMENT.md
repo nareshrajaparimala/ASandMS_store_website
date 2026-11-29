@@ -137,8 +137,8 @@ export const siteConfig = {
   phone: "9606246512",
   whatsapp: "https://wa.me/919606246512",
   address: {
-    full: "No. 30, Khata No. 167, 13th Cross, Gully 1st Right, G K Layout, Hosa Road, E City, Bengaluru — 560100",
-    short: "GK Layout, Hosa Road, E City, Bengaluru",
+    full: "No. 852, 2nd Cross, Near Chitra Studio, C K Nagar, Hosa Road, Electronic City Post, Bengaluru — 560100",
+    short: "C K Nagar, Hosa Road, E City, Bengaluru",
     pincode: "560100",
     city: "Bengaluru",
   },
@@ -446,8 +446,8 @@ const jsonLd = {
   "telephone": "+91-9606246512",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 30, Khata No. 167, 13th Cross, GK Layout, Hosa Road",
-    "addressLocality": "Bengaluru",
+    "streetAddress": "No. 852, 2nd Cross, Near Chitra Studio, C K Nagar, Hosa Road",
+    "addressLocality": "Electronic City Post, Bengaluru",
     "postalCode": "560100",
     "addressCountry": "IN"
   },

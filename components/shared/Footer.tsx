@@ -198,7 +198,7 @@ export function Footer() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/25">
             <span>© 2026 {siteConfig.fullName}. All rights reserved.</span>
             <a href={siteConfig.address.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white/50 transition-colors">
-              No. 30, GK Layout, Hosa Road, Electronic City, Bengaluru — 560100
+              No. 852, C K Nagar, Hosa Road, Electronic City Post, Bengaluru — 560100
             </a>
           </div>
 

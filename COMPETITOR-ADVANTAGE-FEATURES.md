@@ -2,7 +2,7 @@
 ## Reference File for Website Build
 
 **Shop:** Abhishek Stores and Mobile Shop
-**Location:** GK Layout, Hosa Road, Electronic City, Bengaluru 560100
+**Location:** C K Nagar, Hosa Road, Electronic City Post, Bengaluru 560100
 **Service Radius:** 20km — All of South Bengaluru
 **Services:** Mobile Repair · Laptop Repair · Accessories · Tempered Glass · SIM Cards · Mobile Loans
 
@@ -172,7 +172,7 @@ From all competitors — these are mandatory:
   "@type": "LocalBusiness",
   "name": "Abhishek Stores and Mobile Shop",
   "telephone": "+91-9606246512",
-  "address": "No 30, GK Layout, Hosa Road, E City, Bengaluru 560100",
+  "address": "No 852, 2nd Cross, Near Chitra Studio, C K Nagar, Hosa Road, Electronic City Post, Bengaluru 560100",
   "geo": { "latitude": 12.8399, "longitude": 77.6770 },
   "openingHours": "Mo-Su 09:00-21:00",
   "areaServed": ["Electronic City", "Hosa Road", "Bommanahalli", "HSR Layout", "BTM Layout", ...],

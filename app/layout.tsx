@@ -130,8 +130,8 @@ const localBusinessSchema = {
   image: `${siteConfig.url}${siteConfig.ogImage}`,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "No. 30, Khata No. 167, 13th Cross, GK Layout, Hosa Road",
-    addressLocality: "Electronic City",
+    streetAddress: "No. 852, 2nd Cross, Near Chitra Studio, C K Nagar, Hosa Road",
+    addressLocality: "Electronic City Post",
     addressRegion: "Karnataka",
     postalCode: "560100",
     addressCountry: "IN",
@@ -246,8 +246,8 @@ const organizationSchema = {
   },
   address: {
     "@type": "PostalAddress",
-    streetAddress: "No. 30, GK Layout, Hosa Road",
-    addressLocality: "Electronic City",
+    streetAddress: "No. 852, C K Nagar, Hosa Road",
+    addressLocality: "Electronic City Post",
     addressRegion: "Karnataka",
     postalCode: "560100",
     addressCountry: "IN",

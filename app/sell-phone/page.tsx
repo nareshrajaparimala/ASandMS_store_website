@@ -69,7 +69,7 @@ const steps = [
     num: "03",
     icon: "🤝",
     title: "Agree & Hand Over",
-    desc: "Happy with the price? Our technician collects the phone from your doorstep or you can drop it at our shop in GK Layout.",
+    desc: "Happy with the price? Our technician collects the phone from your doorstep or you can drop it at our shop in C K Nagar.",
   },
   {
     num: "04",
